@@ -47,10 +47,10 @@ const HeroSection = () => {
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4 animate-fade-up delay-300">
             <Button variant="hero" size="xl" asChild>
-              <a href="#products">Taste the Legacy: Order Now</a>
+              <a href="#story">Discover Our Story</a>
             </Button>
             <Button variant="heroOutline" size="xl" asChild>
-              <a href="#story">Our Story</a>
+              <a href="#products">Explore Products</a>
             </Button>
           </div>
         </div>
