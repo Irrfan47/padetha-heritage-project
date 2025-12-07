@@ -61,8 +61,8 @@ const Header = () => {
               {link.label}
             </a>
           ))}
-          <Button variant={isScrolled ? "heritage" : "hero"} size="sm">
-            Order Now
+          <Button variant={isScrolled ? "heritage" : "hero"} size="sm" asChild>
+            <a href="#contact">Get in Touch</a>
           </Button>
         </nav>
 
@@ -111,8 +111,10 @@ const Header = () => {
                 {link.label}
               </a>
             ))}
-            <Button variant="heritage" className="mt-2">
-              Order Now
+            <Button variant="heritage" className="mt-2" asChild>
+              <a href="#contact" onClick={() => setIsMobileMenuOpen(false)}>
+                Get in Touch
+              </a>
             </Button>
           </nav>
         </div>
