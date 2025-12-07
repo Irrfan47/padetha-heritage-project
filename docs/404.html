@@ -4,17 +4,25 @@
     <meta charset="utf-8">
     <title>Page Not Found</title>
     <script type="text/javascript">
-        // Single Page Apps for GitHub Pages
-        // 404.html: Redirects all traffic to index.html with hash routing
-        // Corrects the path so React Router can handle it.
+        // ** GitHub Pages Single-Page App Redirect **
 
-        var path = window.location.pathname;
+        // 1. Get the segment of the URL after the domain name
+        var pathSegmentsToKeep = 1; // 1 means we keep "/padetha-heritage-project/"
         
-        // This is the CRITICAL part: it redirects the browser to the base URL
-        // (your index.html), but appends the original path to the hash.
-        // The React Router will then read the path from the hash.
-        window.location.replace("https://irfan47.github.io/padetha-heritage-project/" + '#' + path);
+        var l = window.location;
+        var pathname = l.pathname.split('/');
+        
+        // Remove the non-existent path segment from the current URL path
+        pathname.splice(0, pathSegmentsToKeep);
 
+        // 2. Construct the new URL: Base URL + Hash (#) + Remaining Path
+        l.replace(
+            l.protocol + '//' + l.hostname + 
+            (l.port ? ':' + l.port : '') + 
+            l.pathname.slice(0, 1 + pathSegmentsToKeep) +  // This keeps /padetha-heritage-project/
+            '#' + 
+            pathname.join('/').replace(/^\//, '') // This adds the deep link path to the hash
+        );
     </script>
 </head>
 <body>
