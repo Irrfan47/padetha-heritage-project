@@ -43,7 +43,7 @@ const Header = () => {
             />
           </div>
           <div className={`transition-colors ${isScrolled ? "text-foreground" : "text-cream"}`}>
-            <p className="font-display font-bold text-lg leading-none">Padetha</p>
+            <p className="font-display font-bold text-lg leading-none">Padetha Rusk</p>
             <p className="text-xs opacity-70">Since 1967</p>
           </div>
         </a>

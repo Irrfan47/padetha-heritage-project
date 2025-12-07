@@ -35,17 +35,17 @@ const HeroSection = () => {
           </div>
 
           {/* Headlines */}
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display font-bold text-cream leading-tight mb-6 animate-fade-up delay-100">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display font-bold text-cream leading-tight mb-6 animate-fade-up delay-50">
             Padetha Rusk:{" "}
             <span className="text-gold">The Heritage of 1967</span>
           </h1>
 
-          <p className="text-lg sm:text-xl text-cream/85 mb-10 leading-relaxed animate-fade-up delay-200">
+          <p className="text-lg sm:text-xl text-cream/85 mb-10 leading-relaxed animate-fade-up delay-100">
             Perfectly crispy. Unforgettable flavor. Your tea-time tradition, passed down through generations.
           </p>
 
           {/* CTAs */}
-          <div className="flex flex-col sm:flex-row gap-4 animate-fade-up delay-300">
+          <div className="flex flex-col sm:flex-row gap-4 animate-fade-up delay-150">
             <Button variant="hero" size="xl" asChild>
               <a href="#story">Discover Our Story</a>
             </Button>
@@ -57,7 +57,7 @@ const HeroSection = () => {
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 text-cream/60 animate-float">
+      <div className="absolute bottom-8 left-0 w-full flex justify-center text-cream/60 animate-float">
         <div className="flex flex-col items-center gap-2">
           <span className="text-xs uppercase tracking-widest">Scroll</span>
           <svg

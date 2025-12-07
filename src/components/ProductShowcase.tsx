@@ -30,12 +30,12 @@ const ProductShowcase = () => {
               Our Products
             </span>
           </AnimatedSection>
-          <AnimatedSection delay={100}>
+          <AnimatedSection delay={50}>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-foreground mb-6">
               The Iconic <span className="text-heritage">Golden Rusk</span>
             </h2>
           </AnimatedSection>
-          <AnimatedSection delay={200}>
+          <AnimatedSection delay={100}>
             <p className="text-muted-foreground leading-relaxed">
               Experience the authentic taste that has delighted generations. Each rusk is crafted 
               to deliver the perfect balance of golden crunch and pure, satisfying flavor.
@@ -46,7 +46,7 @@ const ProductShowcase = () => {
         {/* Products Grid */}
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
           {products.map((product, index) => (
-            <AnimatedSection key={product.name} delay={300 + index * 150}>
+            <AnimatedSection key={product.name} delay={150 + index * 150}>
               <div className="group relative bg-card rounded-2xl overflow-hidden shadow-soft hover:shadow-elevated transition-all duration-500">
                 {/* Badge */}
                 <div className="absolute top-4 left-4 z-10 bg-gold text-heritage-dark text-xs font-semibold px-3 py-1 rounded-full">
@@ -110,7 +110,7 @@ const ProductShowcase = () => {
                 desc: "Made with simple, quality ingredients for authentic taste",
               },
             ].map((item, index) => (
-              <AnimatedSection key={item.title} delay={600 + index * 100}>
+              <AnimatedSection key={item.title} delay={150 + index * 100}>
                 <div className="p-6 rounded-xl bg-card shadow-soft">
                   <span className="text-4xl mb-4 block">{item.icon}</span>
                   <h4 className="font-display font-semibold text-foreground mb-2">

@@ -4,19 +4,19 @@ const testimonials = [
   {
     quote: "Every bite takes me back to my grandmother's kitchen in Mandalay. This is the authentic taste I grew up with – nothing else compares.",
     author: "Thiri M.",
-    location: "Los Angeles, USA",
+    location: "Pyawebwe, Myanmar",
     rating: 5,
   },
   {
     quote: "I've tried many rusks abroad, but Padetha is the only one that doesn't fall apart in my tea. The texture is absolutely perfect!",
     author: "Kyaw Z.",
-    location: "Singapore",
+    location: "Yangon, Myanmar",
     rating: 5,
   },
   {
     quote: "Sent these to my parents overseas and they were overjoyed. It's more than a snack – it's a piece of home.",
     author: "May T.",
-    location: "Sydney, Australia",
+    location: "Bago, Myanmar",
     rating: 5,
   },
   {
@@ -60,7 +60,7 @@ const TestimonialsSection = () => {
         {/* Testimonials Grid */}
         <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
           {testimonials.map((testimonial, index) => (
-            <AnimatedSection key={testimonial.author} delay={300 + index * 100}>
+            <AnimatedSection key={testimonial.author} delay={150 + index * 100}>
               <div className="bg-cream/10 backdrop-blur-sm rounded-2xl p-6 lg:p-8 border border-cream/20 hover:border-gold/40 transition-all duration-300 h-full">
                 {/* Stars */}
                 <div className="flex gap-1 mb-4">
@@ -97,7 +97,7 @@ const TestimonialsSection = () => {
         </div>
 
         {/* Social Proof */}
-        <AnimatedSection delay={700}>
+        <AnimatedSection delay={300}>
           <div className="mt-16 text-center">
             <p className="text-cream/70 text-sm mb-4">Loved by thousands across the globe</p>
             <div className="flex items-center justify-center gap-6">
